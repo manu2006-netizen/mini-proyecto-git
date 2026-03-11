@@ -1,1 +1,1 @@
-alert ("hola soy daniel entre otra vez")
+console.log ("hola jotsuesitoi")
