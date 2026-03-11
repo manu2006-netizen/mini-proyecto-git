@@ -1,0 +1,7 @@
+PROYECTO COLABORATIVO GIT
+
+Programador A: Manuel Estiven Penagos
+Programador B: Daniel
+Programador C: Jonathan
+
+Este archivo muestra la estructura inicial del proyecto.
