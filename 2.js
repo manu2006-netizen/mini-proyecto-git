@@ -1,1 +1,1 @@
-console.log ("hola, abjunto mensaje el programador C");
+console.log ("cree est cosita");
